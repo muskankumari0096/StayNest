@@ -1,0 +1,14 @@
+<% layout('/layout/boilerplate.ejs') -%>
+<body>
+    <h4>Here is the complete datail of post with id</h4>
+    <p><%=document.title%></p>
+     <p><%=document.description%></p>
+         <p><%=document.image%></p>
+      <p><%=document.price%></p>
+       <p><%=document.location%></p>
+        <p><%=document.country%></p>
+        <a href="/listings/<%=document.id%>/edit">Edit your post</a>
+        <form method="post" action="/listings/<%=document.id%>?_method=delete">
+            <button>Delete the post</button>
+        </form>
+</body>

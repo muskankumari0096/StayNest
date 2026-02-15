@@ -1,0 +1,13 @@
+<% layout('/layout/boilerplate.ejs') -%>
+<body>
+    <h4>Create a new listing here!!</h4>
+    <form method="post"action="/listings">
+        <input type="text" placeholder="Enter the title here" name="listing[title]"><br><br>
+          <input type="text" placeholder="Enter the description here" name="listing[description]"><br><br>
+             <input type="text" placeholder="Enter the image URL here" name="listing[image]"><br><br>
+          <input type="text" placeholder="Enter the price here" name="listing[price]"><br><br>
+          <input type="text" placeholder="Enter the location here" name="listing[location]"><br><br>
+          <input type="text" placeholder="Enter the country here" name="listing[country]"><br><br>
+        <button>Add</button>
+    </form>
+</body>
